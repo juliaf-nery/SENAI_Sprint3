@@ -1,0 +1,40 @@
+body {
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.lancamento {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.img_lancamento {
+    width: 100%;
+    transition: transform 0.15s ease;
+}
+
+.img_lancamento:hover {
+    transform: scale(1.05);
+}
+
+.ranger_2022 {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+@media (max-width: 767px) {
+    .ranger_2022 {
+        font-size: 65%;
+    }
+}

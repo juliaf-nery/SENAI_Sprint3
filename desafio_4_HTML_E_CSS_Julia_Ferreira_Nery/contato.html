@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="stylesheet" href="./css/main_contato.css">
+    <link rel="stylesheet" href="./css/header_footer.css">
+    <link rel="icon" type="image/png" href="./img/ford-96.png">
+    <title>Contato</title>
+
+</head>
+
+<body>
+    <header>
+        <div class="conteudo">
+            <div class="logo">
+                <img src="./img/logo-ford-256.png" alt="Logo da marca Ford" class="logo_ford">
+            </div>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./lancamento.html">Lançamento</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contato">
+            
+            <div class="carro_xl">
+                <img src="./img/XL Cabine.jpg" alt="Imagem do carro da Ford" class="carro_ford">
+            </div>
+            
+            <div class="container_formulario">
+                <h1>Sobre Você</h1>
+
+                <div class="formulario">
+                    <form>
+                        <input type="text" name="nome_de_usuario" placeholder="NOME DE USUÁRIO*" required>
+                        <input type="email" name="email" placeholder="E-MAIL*" required>
+                        <input type="tel" name="telefone" placeholder="TELEFONE*" required>
+
+                        <select name="assunto" required>
+                            <option value="" disabled selected>TIPO DE CONTATO?</option>
+                            <option value="duvida">Elogio</option>
+                            <option value="sugestao">Reclamação</option>
+                            <option value="reclamacao">Solicitação</option>
+                        </select>
+
+                        <input type="text" name="mensagem" placeholder="MENSAGEM*" required>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="redes_sociais">
+        <div class="conteudo_redes">
+            <p>Redes sociais</p>
+            <a target="_blank" href="https://www.instagram.com/fordbrasil/"><img
+                    src="./img/instagram-logo-50.png"></a>
+            <a target="_blank" href="https://www.facebook.com/ford/?locale=pt_BR"><img
+                    src="./img/facebook-50.png"></a>
+            <a target="_blank" href="https://www.youtube.com/fordbrasil"><img
+                    src="./img/youtube-squared-50.png"></a>
+        </div>
+
+        <p class="copyright">&copy;2026 Ford Brasil | Viva o Novo. Todos os direitos reservados.</p>
+
+        <div class="logo_footer">
+            <img class="conteudo_logo" src="./img/ford-96.png">
+        </div>
+
+    </footer>
+</body>
+
+</html>
